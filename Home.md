@@ -1,5 +1,5 @@
 ## Welcome to the ``Big Pack Suffering: Trading Card Game`` wiki!
-### Here you can find information on the how the game works!
+### Here you can find information on how the game works!
 Tables of contents:
 * [Home](wiki/home)
 * [Getting Started](wiki/GettingStarted)
