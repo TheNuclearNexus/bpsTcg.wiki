@@ -1,4 +1,7 @@
 - The acting player's hand is refilled from the deck
 
-![Mana Display](images/mana_display.png)
+![Filled Hand](images/filled_hand.png)
+
 - Their mana is reset to its max
+
+![Mana Display](images/mana_display.png)
