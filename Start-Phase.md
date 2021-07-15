@@ -7,4 +7,4 @@
 
 ![Mana Display](images/mana_display.png)
 
-###[Back](wiki/Gameplay) | [Next](wiki/Main-Phase)
+### [Back](wiki/Gameplay) | [Next](wiki/Main-Phase)
