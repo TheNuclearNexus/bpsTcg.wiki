@@ -1,4 +1,4 @@
-* [Start Phase](wiki/Start-Phase)
+* [Start Phase](Start-Phase)
 * [Main Phase](wiki/Main-Phase)
 * [Combat Phase](wiki/Combat-Phase)
 * [Post Phase](wiki/Post-Phase)
