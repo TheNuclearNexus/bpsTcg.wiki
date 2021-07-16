@@ -23,3 +23,5 @@ A player must build a deck of cards through the [TCG Table](). A deck contains a
 * [Combat Phase](Combat-Phase)
 * [Post Phase](Post-Phase)
 * [End Phase](End)
+
+### [Back](Getting-Started) | [Next](Start-Phase)
