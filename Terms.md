@@ -10,6 +10,7 @@ The "currency" used to summon a unit
 * Undead
 * Terrestrial
 * Ender
+
 ![Type Chart](images/type_chart.png)
 ## Summoning Lag
 A card with ``Summoning Lag`` will be unable to attack for **1 turn**
