@@ -36,4 +36,19 @@ Card packs can be found rarely in loot chests and from mob drops
 |   Ender Dragon   | Ender       |  100% |
 |      Ravager     | Terrestrial |  50%  |
 
+### Addons from Other Datapacks
+
+|    [Location](https://github.com/CreeperMagnet/the-creepers-code/wiki/Structures)      | [Mana Type](Terms#types-of-mana) | Chance |
+| :------------:   | :---------: | :---: |
+|End City Additions| Ender       |  15%  |
+|  Ocean Monument  | Aquatic     | 12.5% |
+|   Tundra Keep    | Terrestrial |  20%  |
+|Woodland Mansion B| Terrestrial |  10%  |
+
+|    [Entities](https://github.com/CreeperMagnet/the-creepers-code/wiki/Entities)      | [Mana Type](Terms#types-of-mana) | Chance |
+| :------------:   | :---------: | :---: |
+|    Geomancer     | Terrestrial | 12.5% |
+|    Enchanter     | Terrestrial | 12.5% |
+|    Iceologer     | Terrestrial | 12.5% |
+
 ### [Back](Home) | [Next](Gameplay)
