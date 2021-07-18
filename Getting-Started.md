@@ -37,7 +37,7 @@ Card packs can be found rarely in loot chests and from mob drops
 |      Ravager     | Terrestrial |  50%  |
 
 ### Addons from Other Datapacks
-
+#### [The Creeper's Code](https://github.com/CreeperMagnet/the-creepers-code/wiki/)
 |    [Location](https://github.com/CreeperMagnet/the-creepers-code/wiki/Structures)      | [Mana Type](Terms#types-of-mana) | Chance |
 | :------------:   | :---------: | :---: |
 |End City Additions| Ender       |  15%  |
@@ -50,5 +50,4 @@ Card packs can be found rarely in loot chests and from mob drops
 |    Geomancer     | Terrestrial | 12.5% |
 |    Enchanter     | Terrestrial | 12.5% |
 |    Iceologer     | Terrestrial | 12.5% |
-
 ### [Back](Home) | [Next](Gameplay)
