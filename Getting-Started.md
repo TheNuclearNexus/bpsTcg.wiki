@@ -13,27 +13,27 @@
 ## Alternate methods for finding cards
 Card packs can be found rarely in loot chests and from mob drops
 
-|    Location      | [Mana Type](Terms#types-of-mana)
-| :------------:   | :---------: |
-|    Village       | Terrestrial |
-| Pillager Outpost | Terrestrial |
-|  Ruined Portal   |   Hellish   |
-|    Fortress      |   Hellish   |
-|     Bastion      |   Hellish   |
-|   Ocean Ruin     |   Aquatic   |
-|    Shipwreck     |   Aquatic   |
-| Buried Treasure  |   Aquatic   |
-|      Dungeon     |    Undead   |
-|    Mineshaft     |    Undead   |
-|     End City     |    Ender    |
-|   Stronghold     |    Ender    |
+|    Location      | [Mana Type](Terms#types-of-mana) | Chance |
+| :------------:   | :---------: | :---: |
+|    Village       | Terrestrial |  25%  |
+| Pillager Outpost | Terrestrial |  25%  |
+|  Ruined Portal   |   Hellish   |  25%  |
+|    Fortress      |   Hellish   |  50%  |
+|     Bastion      |   Hellish   |  33%  |
+|  Big Ocean Ruin  |   Aquatic   |  25%  |
+|Shipwreck Treasure|   Aquatic   | 12.5% |
+| Buried Treasure  |   Aquatic   |  33%  |
+|      Dungeon     |    Undead   |  25%  |
+|    Mineshaft     |    Undead   | 12.5% |
+|     End City     |    Ender    |  10%  |
+|   Stronghold     |    Ender    | 12.5% |
 
-|    Bosses      | [Mana Type](Terms#types-of-mana)
-| :------------:   | :---------: |
-|   Piglin Brute   | Hellish     |
-|  Elder Guardian  | Aquatic     |
-|      Wither      | Undead      |
-|   Ender Dragon   | Ender       |
-|      Ravager     | Terrestrial |
+|    Bosses      | [Mana Type](Terms#types-of-mana) | Chance |
+| :------------:   | :---------: | :---: |
+|   Piglin Brute   | Hellish     |  100% |
+|  Elder Guardian  | Aquatic     |  25%  |
+|      Wither      | Undead      |  100% |
+|   Ender Dragon   | Ender       |  100% |
+|      Ravager     | Terrestrial |  50%  |
 
 ### [Back](Home) | [Next](Gameplay)
