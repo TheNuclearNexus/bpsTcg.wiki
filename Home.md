@@ -8,6 +8,6 @@ Tables of contents:
   * [Main Phase](wiki/Main-Phase)
   * [Combat Phase](wiki/Combat-Phase)
   * [Post Phase](wiki/Post-Phase)
-  * [End Phase](wiki/End)
+  * [End Phase](wiki/End-Phase)
 
 ### Back | [Next](Getting-Started)

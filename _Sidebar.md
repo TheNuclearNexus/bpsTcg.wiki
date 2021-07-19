@@ -5,5 +5,5 @@
   2. [Main Phase](Main-Phase)
   3. [Combat Phase](Combat-Phase)
   4. [Post Phase](Post-Phase)
-  5. [End Phase](End)
+  5. [End Phase](End-Phase)
 * [Terms](Terms)
