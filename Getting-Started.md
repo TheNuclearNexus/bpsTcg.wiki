@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Obtaining the ``Table``
 ![Table recipe](images/table_recipe.png)
 \* The table will appear as a knowledge book in-game
@@ -31,7 +29,7 @@ Card packs can be found rarely in loot chests and from mob drops
 |    Bosses      | [Mana Type](Terms#types-of-mana) | Chance |
 | :------------:   | :---------: | :---: |
 |   Piglin Brute   | Hellish     |  100% |
-|  Elder Guardian  | Aquatic     |  25%  |
+|  Elder Guardian  | Aquatic     |  40%  |
 |      Wither      | Undead      |  100% |
 |   Ender Dragon   | Ender       |  100% |
 |      Ravager     | Terrestrial |  50%  |

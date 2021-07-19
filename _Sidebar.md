@@ -1,9 +1,9 @@
-* Home
-* Getting Started
-* Gameplay
-   1. Start Phase
-   2. Main Phase
-   3. Combat Phase
-   4. Post Phase
-   5. End Phase
-* Terms
+* [Home](Home)
+* [Getting Started](Getting-Started)
+* [Gameplay](Gameplay)
+  1. [Start Phase](Start-Phase)
+  2. [Main Phase](Main-Phase)
+  3. [Combat Phase](Combat-Phase)
+  4. [Post Phase](Post-Phase)
+  5. [End Phase](End)
+* [Terms](Terms)
